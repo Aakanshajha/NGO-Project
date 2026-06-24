@@ -1,0 +1,288 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* Navbar */
+nav{
+    background: rgb(170, 28, 65);
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    position:fixed;
+    width:100%;
+    top:0;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+ 
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+   color: black;
+
+}
+
+/* Home */
+.home{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+background-image: url('NGO\ image\ 2.jpg');
+background-size: cover;
+    color:white;
+}
+
+.home h1{
+    font-size:50px;
+}
+
+.home p{
+    font-size:22px;
+    margin:15px 0;
+}
+
+.home button{
+    padding:12px 25px;
+    border:none;
+    background-color: rgb(170, 28, 65);
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+/* About */
+.About{
+    color: rgb(170, 28, 65);
+}
+.about{
+    padding:100px 50px;
+    text-align:center;
+}
+
+.about h2{
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Contact */
+.contact{
+    padding:100px 50px;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:20px;
+}
+
+form{
+    max-width:500px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+textarea{
+    height:120px;
+}
+
+form button{
+    background:rgb(170, 28, 65);
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+/* footer */
+
+.footer{
+    background-color: rgb(170, 28, 65);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.footer-content{
+     display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 0;
+} 
+ 
+
+.footer-content p{
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+.footer-content p:hover{
+    color: black;
+    transform: translateY(-3px);
+}
+
+.footer-bottom{
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 15px;
+    
+}
+
+.footer-bottom p{
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+/* dark mode */
+
+#darkModeBtn{
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background: white;
+    color: black;
+    font-weight: bold;
+}
+
+.dark-mode{
+    background-color:#121212;
+    color:white;
+}
+
+.dark-mode .about{
+    background:#1e1e1e;
+    color:white;
+}
+
+.dark-mode .contact{
+    background:#222;
+    color:white;
+}
+.dark-mode .contact .msg{
+    background: rgb(170, 28, 65);
+    color:white;
+}
+
+.dark-mode nav{
+    background:black;
+   
+}
+
+.dark-mode .footer{
+    background:#1e1e1e;
+    
+}
+
+.dark-mode nav ul li a{
+    color:white;}
+
+---------------------------------------------------------
+/* explore about */
+
+
+
+
+.about-page{
+    padding:120px 10% 60px;
+    text-align:center;
+}
+
+.about-page img{
+    width:100%;
+    max-width:700px;
+    border-radius:10px;
+    margin-bottom:30px;
+   
+}
+
+
+
+
+
+
+
+
+
+
+/* footer */
+
+.footer{
+    background-color: rgb(170, 28, 65);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.footer-content{
+     display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 0;
+} 
+ 
+
+.footer-content p{
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+.footer-content p:hover{
+    color: black;
+    transform: translateY(-3px);
+}
+
+.footer-bottom{
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 15px;
+    
+}
+
+.footer-bottom p{
+    font-size: 14px;
+    color: #cbd5e1;
+}
